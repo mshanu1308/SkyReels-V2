@@ -1,0 +1,14 @@
+# Example script for generate_video_script.py
+# Each paragraph is one shot. Tags at the start: [5s], [97f], [cut], [image: file.png]
+STYLE: cinematic, 35mm film, soft warm evening light, gentle camera movement
+
+[5s] A woman in a red coat walks slowly along a rainy harbour at dusk,
+fishing boats bobbing in the water behind her.
+
+[4s] She stops at the iron railing and looks out over the water, rain dripping
+from her hood.
+
+[cut] [3s] Close-up of an old white lighthouse on a rocky point, its lamp
+starting to turn against the darkening sky.
+
+[4s] The beam of light sweeps across the waves toward the harbour.
