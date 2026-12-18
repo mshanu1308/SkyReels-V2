@@ -53,6 +53,10 @@ The demos above showcase 30-second videos generated using our SkyReels-V2 Diffus
 - [ ] Checkpoints of the Step & Guidance Distill Model
 
 
+## 🎬 Video from a script
+
+`generate_video_script.py` turns a written script (one paragraph per shot) into a single video, continuing from shot to shot with the Diffusion Forcing model. See [examples/scripts/README.md](examples/scripts/README.md).
+
 ## 🚀 Quickstart
 
 #### Installation
